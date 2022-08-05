@@ -20,8 +20,8 @@ Initation to linux and Anaconda:
 Learning Materials:
 # Introduction
 # First part: Databases
-* * Introduction
-* * Practical session
+* Introduction
+* Practical session
 # Second part: Transcriptomics
 # Third part: Metagenomics
 * Introduction
