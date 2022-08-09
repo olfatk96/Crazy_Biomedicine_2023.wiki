@@ -22,7 +22,7 @@ You received a fasta file (seq.fasta) with an unknown sequence from a disease ou
 
 (III) Identify three homologous species with different genus. 
 
-2. Bash utility (use the downloaded file: sequence.fasta
+2. Bash utility (use the downloaded file: sequence.fasta)
 
 2.1 Can you identify the identifier that is given to the sequence without opening the file (command line) ?
 `grep ">" `
