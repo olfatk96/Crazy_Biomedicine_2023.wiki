@@ -24,15 +24,16 @@ You received a fasta file (seq.fasta) with an unknown sequence from a disease ou
 
 2. Bash utility (use the downloaded file: sequence.fasta
 
-#Which is the identifer
+2.1 Can you identify the identifier that is given to the sequence without opening the file (command line) ?
+grep ">" 
 
-# Find the TGGCTT pattern in the fasta file
+2.2 Find the TGGCTT pattern in the fasta file
 grep TGGCTT sequence.fasta 
 
-# How many times the pattern appears?
+2.3 How many times the pattern appears?
 grep -o TGGCTT sequence.fasta | wc -l
 
-# See how many times each TGXCTT appears within the sequence (where X can be A,C,G or T)
+2.4 See how many times each TGXCTT appears within the sequence (where X can be A,C,G or T)
 grep -o  TGG.TT sequence.fasta  | sort | uniq -c 
 
 
