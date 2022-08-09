@@ -25,7 +25,7 @@ You received a fasta file (seq.fasta) with an unknown sequence from a disease ou
 2. Bash utility (use the downloaded file: sequence.fasta
 
 2.1 Can you identify the identifier that is given to the sequence without opening the file (command line) ?
-grep ">" 
+`grep ">" `
 
 2.2 Find the TGGCTT pattern in the fasta file
 grep TGGCTT sequence.fasta 
