@@ -4,9 +4,12 @@
 
 
 NCBI: National Center for Biotechnology information (https://www.ncbi.nlm.nih.gov/)
+
 The NCBI is responsible for constantly storing and updating sequence information genomics in the GenBank, to publish an index of scientific articles on biomedicine, biotechnology, biochemistry, genetics and genomics at PubMed, [2] and compiling diseases human genetics in the OMIM, [3] as well as collecting other relevant biotechnological data in various databases. All NCBI databases are available on the internet in a way and can be accessed using the Entrez search engine. [4] The NCBI also offers some tools bioinformatics for DNA, RNA and protein sequence analysis; one of the most used tools is BLAST
 
-BLAST: Basic Local Alignment Search Tool (https://blast.ncbi.nlm.nih.gov/)
+BLAST: Basic Local Alignment Search Tool (https://blast.ncbi.nlm.nih.gov/) 
+
+The Basic Local Alignment Search Tool (BLAST) finds regions of local similarity between sequences. The program compares nucleotide or protein sequences to sequence databases and calculates the statistical significance of matches. BLAST can be used to infer functional and evolutionary relationships between sequences as well as help identify members of gene families.
 
 
 ## Practical session
