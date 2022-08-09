@@ -18,15 +18,12 @@ Initation to linux and Anaconda:
 
 ***
 Learning Materials:
-# Introduction
-# First part: Databases
-* Introduction
-* Practical session
-# Second part: Transcriptomics
-# Third part: Metagenomics
-* Introduction
-* Quality control
-* Taxonomy assigntment
-* Comparison of groups
+# 10.00 - 10.30h. Introduction 
+# 10.30 - 11.00h. Databases
+# 11.00 - 11.30h. Break
+# 11.30 - 12.30h. Transcriptomics
+# 12.30 - 13.30h. Metagenomics
+# 13.30 - 14.00h. Data integration. Discussion and conclusion
+
 
 
