@@ -28,13 +28,13 @@ You received a fasta file (seq.fasta) with an unknown sequence from a disease ou
 `grep ">" `
 
 2.2 Find the TGGCTT pattern in the fasta file
-grep TGGCTT sequence.fasta 
+`grep TGGCTT sequence.fasta `
 
 2.3 How many times the pattern appears?
-grep -o TGGCTT sequence.fasta | wc -l
+`grep -o TGGCTT sequence.fasta | wc -l`
 
 2.4 See how many times each TGXCTT appears within the sequence (where X can be A,C,G or T)
-grep -o  TGG.TT sequence.fasta  | sort | uniq -c 
+`grep -o  TGG.TT sequence.fasta  | sort | uniq -c `
 
 
 
