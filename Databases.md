@@ -2,4 +2,38 @@
 
 ## Introduction
 
+
+NCBI: National Center for Biotechnology information (https://www.ncbi.nlm.nih.gov/)
+The NCBI is responsible for constantly storing and updating sequence information genomics in the GenBank, to publish an index of scientific articles on biomedicine, biotechnology, biochemistry, genetics and genomics at PubMed, [2] and compiling diseases human genetics in the OMIM, [3] as well as collecting other relevant biotechnological data in various databases. All NCBI databases are available on the internet in a way and can be accessed using the Entrez search engine. [4] The NCBI also offers some tools bioinformatics for DNA, RNA and protein sequence analysis; one of the most used tools is BLAST
+
+BLAST: Basic Local Alignment Search Tool (https://blast.ncbi.nlm.nih.gov/)
+
+
 ## Practical session
+
+1. Sequence and Homology based annotation
+
+You received a fasta file (seq.fasta) with an unknown sequence from a disease outbreak at Hospital Clínic de Barcelona. In order to detect which is the cause, understand its level of danger and give recommendations to the patients, family members and staff you need to characterize it: 
+
+(I) We will start the hands-on session with the Basic Local Alignment Sequences Tool (BLAST) https://blast.ncbi.nlm.nih.gov/Blast.cgi which will enable us to compare the sequence with characterized sequences present in different databases. First of all, decide which of the blast are you going to choose according to the type of sequence you have (DNA, RNA or protein). Can you identify the sequence? From which organism the sequence belongs to?
+
+
+(II) Visit NCBI https://www.ncbi.nlm.nih.gov/, and make a search from the organism. Indicate the id of the reference sequence belonging to this organism. Download the complete sequence. Identify the coding regions and the corresponding protein product, how many are there?. Locate the secreted TNF binding protein. Which are its coordinates and which are the three last aminoacids that contains?
+
+(III) Identify three homologous species with different genus. 
+
+2. Bash utility (use the downloaded file: sequence.fasta
+
+#Which is the identifer
+
+# Find the TGGCTT pattern in the fasta file
+grep TGGCTT sequence.fasta 
+
+# How many times the pattern appears?
+grep -o TGGCTT sequence.fasta | wc -l
+
+# See how many times each TGXCTT appears within the sequence (where X can be A,C,G or T)
+grep -o  TGG.TT sequence.fasta  | sort | uniq -c 
+
+
+
