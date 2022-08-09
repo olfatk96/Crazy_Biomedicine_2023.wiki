@@ -1,6 +1,4 @@
-# Part 1: Databases
-
-## Introduction
+# Introduction
 
 
 NCBI: National Center for Biotechnology information (https://www.ncbi.nlm.nih.gov/)
@@ -12,7 +10,7 @@ BLAST: Basic Local Alignment Search Tool (https://blast.ncbi.nlm.nih.gov/)
 The Basic Local Alignment Search Tool (BLAST) finds regions of local similarity between sequences. The program compares nucleotide or protein sequences to sequence databases and calculates the statistical significance of matches. BLAST can be used to infer functional and evolutionary relationships between sequences as well as help identify members of gene families.
 
 
-## Practical session
+# Practical session
 
 1. Sequence and Homology based annotation
 
