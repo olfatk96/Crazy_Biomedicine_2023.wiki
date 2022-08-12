@@ -45,7 +45,7 @@ errR <- learnErrors(filtRs, multithread=TRUE)
 ```
 
 
-After that, dereplication, sample inference and merge of paired reads: So we want to combine identical sequence into unique sequences and assess their abundances. Here it is where we use the dada algorithm that uses the learning erorrs. 
+After that, dereplication, sample inference and merge of paired reads: So we want to combine identical sequence into unique sequences and assess their abundances. Here it is where we use the dada algorithm that uses the learning errors. 
 We merge both forward and reverse reads to obtain full denoised sequences. 
 
 
