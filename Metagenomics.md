@@ -84,7 +84,7 @@ dim(seqtab.nochim)
 1 - sum(seqtab.nochim)/sum(seqtab)
 ```
 
-#Taxonomy assignment
+# Taxonomy assignment 
 
 ```{r}
 #Indicate the path were the database is found
