@@ -29,6 +29,8 @@ Here we will be analyzing 16S rRNA sequencing from Fecal Immunochemical test sam
 
 # Practical session
 
+The input samples and different files that you will need during this session are available at: https://github.com/olfatk96/Crazy_Biomedicine_2022/tree/main/Metagenomics
+
 ## Quality control and filtering and trimming
 
 {Part en el meu ordinador personal, fins out}
