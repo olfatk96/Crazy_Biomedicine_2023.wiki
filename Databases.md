@@ -13,29 +13,29 @@ The Basic Local Alignment Search Tool (BLAST) finds regions of local similarity 
 
 # Practical session
 
-1. Sequence and Homology based annotation
+**1. Sequence and Homology based annotation**
 
 You received a fasta file (seq.fasta) with an unknown sequence from a disease outbreak at Hospital Clínic de Barcelona. In order to detect which is the cause, understand its level of danger and give recommendations to the patients, family members and staff you need to characterize it: 
 
-(I) We will start the hands-on session with the Basic Local Alignment Sequences Tool (BLAST) https://blast.ncbi.nlm.nih.gov/Blast.cgi which will enable us to compare the sequence with characterized sequences present in different databases. First of all, decide which of the blast are you going to choose according to the type of sequence you have (DNA, RNA or protein). Can you identify the sequence? From which organism the sequence belongs to?
+   **1.1.** We will start the hands-on session with the Basic Local Alignment Sequences Tool (BLAST) https://blast.ncbi.nlm.nih.gov/Blast.cgi which will enable us to compare the sequence with characterized sequences present in different databases. First of all, decide which of the blast are you going to choose according to the type of sequence you have (DNA, RNA or protein). Can you identify the sequence? From which organism the sequence belongs to?
 
 
-(II) Visit NCBI https://www.ncbi.nlm.nih.gov/, and make a search from the organism. Indicate the id of the reference sequence belonging to this organism. Download the complete sequence. Identify the coding regions and the corresponding protein product, how many are there?. Locate the secreted TNF binding protein. Which are its coordinates and which are the three last aminoacids that contains?
+   **1.2.** Visit NCBI https://www.ncbi.nlm.nih.gov/, and make a search from the organism. Indicate the id of the reference sequence belonging to this organism. Download the complete sequence. Identify the coding regions and the corresponding protein product, how many are there?. Locate the secreted TNF binding protein. Which are its coordinates and which are the three last aminoacids that contains?
 
-(III) Identify three homologous species with different genus. 
+   **1.3** Identify three homologous species with different genus. 
 
-2. Bash utility (use the downloaded file: sequence.fasta)
+**2.** **Bash utility** (use the downloaded file: sequence.fasta)
 
-2.1. Can you identify the identifier that is given to the sequence without opening the file (command line) ?
-
-
-2.2. Find the TGGCTT pattern in the fasta file
+**2.1.** Can you identify the identifier that is given to the sequence without opening the file (command line) ?
 
 
-2.3. How many times the pattern appears?
+**2.2.** Find the TGGCTT pattern in the fasta file
 
 
-2.4. See how many times each TGXCTT appears within the sequence (where X can be A,C,G or T)
+**2.3.** How many times the pattern appears?
+
+
+**2.4.** See how many times each TGXCTT appears within the sequence (where X can be A,C,G or T)
 
 
 
