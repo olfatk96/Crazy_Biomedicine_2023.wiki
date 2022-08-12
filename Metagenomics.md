@@ -140,3 +140,93 @@ Creation of the phyloseq object for further exploration. Load the package to be 
 ```{r}
 library(phyloseq)
 ```
+
+Creation of the phyloseq object: 
+
+``` {r}
+OTU = otu_table(asv_table, taxa_are_rows=TRUE)
+TAX = tax_table(Tax_table)
+samples = sample_data(Metadata)
+```
+
+```{r}
+dim(OTU)
+dim(TAX)
+dim(samples)
+```
+
+``` {r}
+ps <- phyloseq(OTU, TAX, samples)
+```
+
+```{r}
+ps 
+```
+
+Exploration of the data: 
+
+How many males and females you have in the group? Which is their median age?
+
+```{r}
+median(ps@sam_data$Age, na.rm = TRUE)
+```
+
+```{r}
+ps_males <- subset_samples(ps, ps@sam_data$Sex == "Male")
+ps_females <- subset_samples(ps, ps@sam_data$Sex == "Female")
+```
+
+```{r}
+median(ps_males@sam_data$Age, na.rm = TRUE)
+median(ps_females@sam_data$Age, na.rm = TRUE)
+```
+
+Which are the diagnostic groups (See variable Dx):
+
+```{r}
+table(ps@sam_data$Dx)
+```
+
+
+Calculation of alpha diversity metrics
+
+```{r}
+rich = estimate_richness(ps, measures = c("Observed","Shannon", "Simpson"))
+```
+
+
+
+Plotting and comparing between Diagnostic groups: 
+```{r}
+alpha_meas = c("Observed","Shannon","Simpson")
+(p <- plot_richness(ps, "Dx", "Dx", measures=alpha_meas))
+blue.bold.italic.16.text <- element_text(face = "bold.italic", color = "black", size = 10)
+p1 <- p + geom_boxplot(data=p$data, aes(x=Dx, y=value, color = NULL ), alpha=0.1) + stat_compare_means( label.y.npc = "bottom", label.x.npc = "center") + theme(axis.text.x = blue.bold.italic.16.text)
+```
+
+
+Calculation of beta diversity metrics
+
+``` {r}
+bray_distance_samples <- as.matrix(distance(ps, method = "bray"))
+```
+
+Plot of diversity metrics
+
+``` {r}
+pslog <- transform_sample_counts(ps, function(x) log(1 + x))
+out.pcoa.log <- ordinate(ps,  method = "MDS", distance = "bray")
+evals <- out.pcoa.log$values[,1]
+
+
+plot_ordination(pslog, out.pcoa.log, color = "Risk",
+                  shape = "Phase") +
+  labs(col = "Dx", shape = "Phase", size = 20)+
+  coord_fixed(sqrt(evals[2] / evals[1]))
+```
+
+Comparison of a particular bacteria between groups of Diagnosis
+
+
+
+
