@@ -2,7 +2,7 @@ h1. *CRAZY ABOUT BIOMEDICINE 2022*
 
 ***
 
-h2. Workshop Description
+h2. An omics complex puzzle? Let’s decipher it by using Bioinformatics!
 
 Complex biological diseases such as cancer and Alzheimer are caused by a combination of genetic and environmental factors, and in many cases we have not yet identified or established a relationship between them to shed light to the understanding of the origin and progression of such biological problems. 
 
@@ -11,6 +11,8 @@ Multi-omics profiling and integration combines different types of data for a bet
 One of the branches of the ‘Omics’ sciences is transcriptomics which involves the study of all the RNA molecules (including mRNA, tRNA, rRNA, and other non-coding RNAs) within a cell, otherwise known as the transcriptome. Consequently, by analyzing the transcriptome researchers can determine if a gene is turned on or off in the cells and tissues of an organism. On the other hand, metagenomics is the study of the genetic material (genomes) from a mixed community of organisms of a sample. Understanding the microbial communities living within each individual (microbiome), and its relationships with host genetics, diet and environment, can reveal links with disease or health.
 
 In our workshop you will be immersed in the computational world (dry lab) understanding its synergy with the experimental lab (wet lab), and you will learn how to obtain transcriptomics and metagenomics data and also how to use bioinformatics tools to analyze them and to add missing pieces to these mentioned complex puzzles. 
+
+!https://static.abc.es/Media/201505/27/puzzle-juego-logica--644x362.jpg!
 
 ***
 
