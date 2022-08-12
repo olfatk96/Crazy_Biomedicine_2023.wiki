@@ -73,7 +73,7 @@ Construct sequence table:
 seqtab <- makeSequenceTable(mergers)
 ```
 
-Remove chimeras (the source of these sequences can be experimental, they are a combination of left-segment and right-segment from two more abundant "parent sequences).
+Remove chimeras (the source of these sequences can be experimental, they are a combination of left-segment and right-segment from two more abundant "parent" sequences).
 
 ```{r}
 seqtab.nochim <- removeBimeraDenovo(seqtab, method="consensus", multithread=TRUE)
@@ -125,7 +125,7 @@ summary(is.na(tax_spec.print[,"Species"]))
 ```
 
 
-Application of some changes and filters in the result (Not shown here, for time constrains). We are going to upload the finally tables and continue here with the exploration (Indicate the path in which you downloaded the tables): 
+Application of some changes and filters in the result (Not shown here, for time constrains). We are going to upload the final tables and continue here with the exploration (Indicate the path in which you downloaded the tables): 
 
 ```{r}
 asv_table <- readRDS("path/asv.rds")
