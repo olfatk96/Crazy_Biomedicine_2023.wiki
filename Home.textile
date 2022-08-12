@@ -2,7 +2,7 @@ h1. *CRAZY ABOUT BIOMEDICINE 2022*
 
 ***
 
-h2. Workshop Description:
+h2. Workshop Description
 
 Complex biological diseases such as cancer and Alzheimer are caused by a combination of genetic and environmental factors, and in many cases we have not yet identified or established a relationship between them to shed light to the understanding of the origin and progression of such biological problems. 
 
@@ -14,7 +14,7 @@ In our workshop you will be immersed in the computational world (dry lab) unders
 
 ***
 
-h2. Schedule: 
+h2. Schedule
 
 10.00 - 10.30h. Introduction 
 10.30 - 11.00h. Databases
