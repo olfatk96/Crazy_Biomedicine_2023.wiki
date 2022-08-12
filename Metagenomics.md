@@ -33,6 +33,108 @@ Here we will be analyzing 16S rRNA sequencing from Fecal Immunochemical test sam
 
 {Part en el meu ordinador personal, fins out}
 
+Dada2 pipeline, uses an algorithm (dada) that needs a matrix containing the error model of the data, in order to correct amplicon errors.
+
+Let's create an object with the learning of the error rates for both forward and reverse reads:
+
+```{r}
+errF <- learnErrors(filtFs, multithread=TRUE)
+errR <- learnErrors(filtRs, multithread=TRUE)
+```
+
+
+After that, dereplication, sample inference and merge of paired reads: So we want to combine identical sequence into unique sequences and assess their abundances. Here it is where we use the dada algorithm that uses the learning erorrs. 
+We merge both forward and reverse reads to obtain full denoised sequences. 
+
+
+```{r}
+mergers <- vector("list", length(sample.names))
+names(mergers) <- sample.names
+
+for(sam in sample.names) {
+  # cat("Processing:", sam, "\n")
+  derepF <- derepFastq(filtFs[ startsWith(basename(filtFs), sprintf("%s_F",sam)) ], verbose = T)
+  ddF <- dada(derepF, err=errF, multithread=TRUE)
+  
+  derepR <- derepFastq(filtRs[ startsWith(basename(filtRs), sprintf("%s_R",sam)) ], verbose = T)
+  ddR <- dada(derepR, err=errR, multithread=TRUE)
+  
+  merger <- mergePairs(ddF, derepF, ddR, derepR)
+  mergers[[sam]] <- merger
+}
+rm(derepF); rm(derepR)
+```
+
+
+Construct sequence table:
+```{r}
+seqtab <- makeSequenceTable(mergers)
+```
+
+Remove chimeras (the source of these sequences can be experimental, they are a combination of left-segment and right-segment from two more abundant "parent sequences).
+
+```{r}
+seqtab.nochim <- removeBimeraDenovo(seqtab, method="consensus", multithread=TRUE)
+dim(seqtab)
+dim(seqtab.nochim)
+(ncol(seqtab)-ncol(seqtab.nochim))
+(ncol(seqtab)-ncol(seqtab.nochim))/ncol(seqtab)
+1 - sum(seqtab.nochim)/sum(seqtab)
+```
+
 ## Taxonomy assignment
+```{r}
+#Indicate the path were the database is found
+path.tut <- "path"
+tax <- assignTaxonomy(seqtab.nochim, sprintf("%s/silva_nr_v132_train_set.fa.gz",path.tut), multithread=TRUE)
+```
+
+
+# Add species
+```{r}
+tax_spec <- addSpecies(tax, sprintf("%s/silva_species_assignment_v132.fa.gz",path.tut))
+```
+
+
+Remove "." from any taxa names because it will break part of the pipeline later that relies on splitting names by "."
+```{r}
+tax[ grepl('\\.',tax) ] <- gsub('\\.','_',tax[grepl('\\.',tax)])
+tax_spec[ grepl('\\.',tax_spec) ] <- gsub('\\.','_',tax_spec[grepl('\\.',tax_spec)])
+```
+
+
+
+# inspect taxonomic assignments
+```{r}
+tax.print <- tax # Removing sequence rownames for display only
+rownames(tax.print) <- NULL
+head(tax.print)
+
+tax_spec.print <- tax_spec # Removing sequence rownames for display only
+rownames(tax_spec.print) <- NULL
+head(tax_spec.print)
+
+summary(is.na(tax_spec.print[,"Phylum"]))
+summary(is.na(tax_spec.print[,"Class"]))
+summary(is.na(tax_spec.print[,"Order"]))
+summary(is.na(tax_spec.print[,"Family"]))
+summary(is.na(tax_spec.print[,"Genus"]))
+summary(is.na(tax_spec.print[,"Species"]))
+```
+
+
+Application of some changes and filters in the result (Not shown here, for time constrains). We are going to upload the finally tables and continue here with the exploration (Indicate the path in which you downloaded the tables): 
+
+```{r}
+asv_table <- readRDS("path/asv.rds")
+tax_table <- readRDS("path/taxtable.rds")
+metadata <- readRDS("path/metadata.rds")
+
+```
 
 ## Alpha and beta diversity metrics and Comparison of groups
+
+Creation of the phyloseq object for further exploration. Load the package to be used:
+```{r}
+library(phyloseq)
+```
