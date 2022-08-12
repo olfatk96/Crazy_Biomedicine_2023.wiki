@@ -22,9 +22,9 @@ The 16S subunit ribosomal gene has nine hypervariable regions that
 can be amplified with the use of universal PCR primers. Sequencing of these amplicons and comparison to rRNA sequence
 databases such as the SILVA database https://www.arb-silva.de/ , allows assessing
 what taxa are present in a sample, and their relative abundances.
-
-<img src="https://www.repertoire.co.jp/en/asset/imgs/research/technology/16srrnainfo/thumb_01.png" width="500" class="center">
-
+<p align="center">
+<img src="https://www.repertoire.co.jp/en/asset/imgs/research/technology/16srrnainfo/thumb_01.png" width="500" >
+</p>
 Here we will be analyzing 16S rRNA sequencing from Fecal Immunochemical test samples. This samples are used here in Catalonia, as in other regions around the world, for Colorectal cancer (CRC) screening. They signal if there is the presence of hidden blood on the stool. If positive a colonoscopy is carried out. 
 
 # Practical session
