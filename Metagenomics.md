@@ -194,7 +194,10 @@ Calculation of alpha diversity metrics
 rich = estimate_richness(ps, measures = c("Observed","Shannon", "Simpson"))
 ```
 
-
+Which is the sample that has more diversity (Observed index)?
+```{r}
+#Write the command 
+```
 
 Plotting and comparing between Diagnostic groups: 
 ```{r}
