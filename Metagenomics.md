@@ -82,7 +82,7 @@ dim(seqtab.nochim)
 1 - sum(seqtab.nochim)/sum(seqtab)
 ```
 
-## Taxonomy assignment
+Taxonomy assignment
 ```{r}
 #Indicate the path were the database is found
 path.tut <- "path"
@@ -90,7 +90,7 @@ tax <- assignTaxonomy(seqtab.nochim, sprintf("%s/silva_nr_v132_train_set.fa.gz",
 ```
 
 
-# Add species
+Add species
 ```{r}
 tax_spec <- addSpecies(tax, sprintf("%s/silva_species_assignment_v132.fa.gz",path.tut))
 ```
@@ -104,7 +104,7 @@ tax_spec[ grepl('\\.',tax_spec) ] <- gsub('\\.','_',tax_spec[grepl('\\.',tax_spe
 
 
 
-# inspect taxonomic assignments
+Inspect taxonomic assignments
 ```{r}
 tax.print <- tax # Removing sequence rownames for display only
 rownames(tax.print) <- NULL
