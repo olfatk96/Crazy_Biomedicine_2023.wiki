@@ -22,7 +22,7 @@ You received a fasta file (seq.fasta) with an unknown sequence from a disease ou
 
    **1.2.** Visit NCBI https://www.ncbi.nlm.nih.gov/, and make a search from the organism. Indicate the id of the reference sequence belonging to this organism. Download the complete sequence. Identify the coding regions and the corresponding protein product, how many are there?. Locate the secreted TNF binding protein. Which are its coordinates and which are the three last aminoacids that contains?
 
-   **1.3** Identify three homologous species with different genus. 
+   **1.3** Identify three homologous species with different genus (tip: Use BLAST!)
 
 **2.** **Bash utility** (use the downloaded file: sequence.fasta)
 
