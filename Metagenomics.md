@@ -23,10 +23,16 @@ can be amplified with the use of universal PCR primers. Sequencing of these ampl
 databases such as the SILVA database https://www.arb-silva.de/ , allows assessing
 what taxa are present in a sample, and their relative abundances.
 
+<img src="https://www.repertoire.co.jp/en/asset/imgs/research/technology/16srrnainfo/thumb_01.png" width="500" class="center">
+
 Here we will be analyzing 16S rRNA sequencing from Fecal Immunochemical test samples. This samples are used here in Catalonia, as in other regions around the world, for Colorectal cancer (CRC) screening. They signal if there is the presence of hidden blood on the stool. If positive a colonoscopy is carried out. 
 
 # Practical session
 
+## Quality control and filtering and trimming
+
 {Part en el meu ordinador personal, fins out}
 
-Taxonomy assignment
+## Taxonomy assignment
+
+## Alpha and beta diversity metrics and Comparison of groups
