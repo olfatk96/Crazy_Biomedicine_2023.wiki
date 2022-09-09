@@ -29,3 +29,50 @@ h2. Schedule
 
 !https://media.istockphoto.com/vectors/mad-scientist-vector-id158789657?k=20&m=158789657&s=612x612&w=0&h=ue6s9WC2s2xOCUj6VNWdxKkbkTS0il0DAAL1UoFYLgc=!
 
+***
+
+h2. Requirements 
+
+R
+https://cran.r-project.org/bin/windows/base/
+
+Rstudio
+https://www.rstudio.com/products/rstudio/download/#download
+
+
+# Packages installation
+```{r}
+if (!require("BiocManager", quietly = TRUE))
+  install.packages("BiocManager")
+
+BiocManager::install("DESeq2")
+
+if (!require("BiocManager", quietly = TRUE))
+  install.packages("BiocManager")
+
+BiocManager::install("EnhancedVolcano")
+
+if (!require("BiocManager", quietly = TRUE))
+  install.packages("BiocManager")
+
+BiocManager::install("dada2")
+
+if (!require("BiocManager", quietly = TRUE))
+  install.packages("BiocManager")
+
+BiocManager::install("phyloseq")
+
+```
+
+From tools install: ggplot2,pheatmap,dplyr
+
+Check if the packages are installed.
+
+```{r}
+library(DESeq2)
+library(ggplot2)
+library(pheatmap)
+library(dplyr)
+library(dada2)
+library(phyloseq)
+```
