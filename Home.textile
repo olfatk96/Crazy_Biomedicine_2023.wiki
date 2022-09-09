@@ -18,7 +18,7 @@ In our workshop you will be immersed in the computational world (dry lab) unders
 
 h2. Schedule
 
-"SLIDES":https://docs.google.com/presentation/d/1kDybenR9YihpQEuh-UW6Ej4oKHotY9ao599RtQVzwtA/edit?usp=sharing (starts 93)
+"SLIDES":https://docs.google.com/presentation/d/1kDybenR9YihpQEuh-UW6Ej4oKHotY9ao599RtQVzwtA/edit?usp=sharing (the practical session starts at slide 93)
 
 10.00 - 10.30h. Introduction 
 10.30 - 11.00h. Databases
